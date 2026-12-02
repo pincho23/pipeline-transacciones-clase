@@ -1,0 +1,18 @@
+# Datos generados por el pipeline: se pueden volver a crear, no se versionan
+data/processed/*
+!data/processed/.gitkeep
+
+# Bases de datos locales
+*.duckdb
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secretos: NUNCA se suben a GitHub
+.env
+*.pem
+credentials*
